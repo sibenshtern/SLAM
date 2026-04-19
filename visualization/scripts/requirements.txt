@@ -1,4 +1,4 @@
-black==24.10.0
+black==26.3.1
 numpy==1.26.4
 open3d==0.18.0
 pandas==2.2.3
